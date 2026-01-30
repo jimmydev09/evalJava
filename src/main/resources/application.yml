@@ -1,0 +1,12 @@
+runner:
+  mode: docker
+  image: openjdk:17-jdk-alpine
+  timeout:
+    compile: 5
+    run: 3
+  cpu: "1"
+  memory: 256m
+  pidsLimit: 128
+
+
+
